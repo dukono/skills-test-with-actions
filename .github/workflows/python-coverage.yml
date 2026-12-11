@@ -4,14 +4,15 @@ on:
   pull_request:
     branches:
       - main
-
+    
 permissions:
   pull-requests: write
 
 jobs:
+  
   python-coverage:
     runs-on: ubuntu-latest
-
+    environment: env.sec
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
