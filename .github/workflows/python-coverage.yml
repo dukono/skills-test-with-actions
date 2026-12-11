@@ -25,6 +25,8 @@ jobs:
             echo ${{secrets.SEC_ENV1}}
             echo ${{secrets.SEC_REPO}}
             echo ${{secrets.ENV_VAR}}
+            echo ${{vars.ENV_VAR}}
+            
             pip install -r requirements.txt
             pip install pytest==8.4.1
             pip install coverage==7.9
